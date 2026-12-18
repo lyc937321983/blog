@@ -18,13 +18,6 @@ token：sXyzP9GSA68fbBKkLXpYY5Kn
 
 #### 部署说明
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+1.  npm run build
+2.  npm run deploy
+3.  setting -> pages -> Unpublish site
